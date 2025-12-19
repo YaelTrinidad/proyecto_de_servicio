@@ -1,0 +1,82 @@
+====================================================================
+                 PROYECTO INGÉNESIS - INSTRUCCIONES
+====================================================================
+
+¡Hola Pou! Ya están listos los archivos HTML en esta carpeta. 
+
+📁 ARCHIVOS CREADOS:
+--------------------------------------------------------------------
+✅ index.html              - Página de inicio
+✅ publicaciones.html      - Página de publicaciones
+✅ css/style.css           - Estilos completos
+✅ js/app.js               - JavaScript para interactividad
+
+
+📸 FALTA: COPIAR LAS IMÁGENES
+--------------------------------------------------------------------
+
+NECESITAS copiar las imágenes del ZIP que descargaste a la carpeta "images"
+
+1. Ve a: C:\Users\merin\Downloads\ingenesis-proyecto-completo\public\images\
+
+2. Copia TODOS los archivos de esa carpeta
+
+3. Pégalos en: C:\Users\merin\OneDrive\Escritorio\proyecto_de_servicio\images\
+
+Las imágenes que necesitas copiar son:
+   - logos-banner.png
+   - logo-posgrado.png
+   - ilustracion-ciencia.jpg
+   - edificio-posgrado.jpg
+   - edificio-tecnm.jpg
+   - citea-2025.jpg
+   - reunion-tecnm.jpg
+
+
+🌐 CÓMO ABRIR LA PÁGINA:
+--------------------------------------------------------------------
+
+OPCIÓN 1 (Más fácil):
+   - Haz doble clic en "index.html"
+   - Se abrirá en tu navegador predeterminado
+
+OPCIÓN 2 (Si no funciona el doble clic):
+   - Click derecho en "index.html"
+   - "Abrir con" → Chrome/Edge/Firefox
+
+
+📋 PÁGINAS DISPONIBLES:
+--------------------------------------------------------------------
+✅ index.html              - Página principal (Inicio)
+✅ publicaciones.html      - Lista de publicaciones
+
+⏳ Faltan por crear:
+   - comite-editorial.html
+   - politicas.html
+
+
+💡 NOTA IMPORTANTE:
+--------------------------------------------------------------------
+- Esta es una versión DEMO en HTML puro
+- NO necesitas Laravel ni servidor para ver el diseño
+- Las páginas del menú desplegable aún no están creadas
+- Algunos links no funcionan (son solo para demostración)
+
+
+📝 DESPUÉS DE REVISAR:
+--------------------------------------------------------------------
+Cuando revises la página, dime:
+
+1. ¿Qué te gusta? ✨
+2. ¿Qué cambiarías? 🔧
+3. ¿Qué falta? ➕
+4. ¿Algo que no funciona? 🐛
+
+
+==================================================================
+
+¿NECESITAS AYUDA?
+
+Si tienes algún problema, avísame y te ayudo a resolverlo.
+
+==================================================================

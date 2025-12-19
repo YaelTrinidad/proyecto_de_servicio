@@ -1,0 +1,160 @@
+=================================================================
+           INSTRUCCIONES FINALES - PROYECTO INGÉNESIS LARAVEL
+=================================================================
+
+¡Hola Pou! Ya están casi todos los archivos listos en tu carpeta.
+
+📁 ARCHIVOS YA CREADOS EN TU CARPETA:
+-----------------------------------------------------------------
+✅ resources/views/layouts/app.blade.php  - Layout principal
+✅ resources/views/inicio.blade.php       - Página de inicio
+✅ routes/web.php                         - Todas las rutas
+✅ public/css/style.css                   - Estilos completos
+✅ public/js/app.js                       - JavaScript
+✅ public/images/*                        - Todas las imágenes (7 archivos)
+
+
+📦 DESCARGAR EL ZIP COMPLETO:
+-----------------------------------------------------------------
+
+Descarga el archivo: "ingenesis-laravel-completo.zip" 
+
+Este ZIP contiene TODOS los archivos que faltan:
+   - Todas las páginas Blade (publicaciones, comité, políticas)
+   - Documentación completa
+   - README y guías
+
+
+🚀 OPCIÓN 1: INSTALACIÓN AUTOMÁTICA (RECOMENDADO)
+-----------------------------------------------------------------
+
+1. Descarga el ZIP "ingenesis-laravel-completo.zip"
+
+2. Colócalo en: C:\Users\merin\Downloads\
+
+3. Ejecuta el script de instalación:
+   - Click derecho en "INSTALAR.ps1"
+   - "Ejecutar con PowerShell"
+
+4. El script copiará automáticamente TODOS los archivos
+
+
+🔧 OPCIÓN 2: INSTALACIÓN MANUAL
+-----------------------------------------------------------------
+
+1. Descarga y descomprime el ZIP
+
+2. Copia manualmente:
+   - resources/views/* → proyecto_de_servicio/resources/views/
+   - routes/web.php → proyecto_de_servicio/routes/
+   - public/* → proyecto_de_servicio/public/
+
+
+📋 DESPUÉS DE COPIAR LOS ARCHIVOS:
+-----------------------------------------------------------------
+
+Necesitas instalar Laravel completo:
+
+1. Abre PowerShell en la carpeta del proyecto
+
+2. Ejecuta estos comandos:
+
+   cd C:\Users\merin\OneDrive\Escritorio\proyecto_de_servicio
+   
+   composer create-project laravel/laravel .
+   
+   # Esto instalará Laravel en la carpeta actual
+   # NO reemplazará tus archivos, solo agregará lo que falta
+
+3. Configura el proyecto:
+
+   copy .env.example .env
+   php artisan key:generate
+
+4. Levanta el servidor:
+
+   php artisan serve
+
+5. Abre en el navegador:
+
+   http://localhost:8000
+
+
+✅ LO QUE YA FUNCIONA:
+-----------------------------------------------------------------
+✅ Diseño completo con colores institucionales
+✅ Navegación con menús desplegables
+✅ Página de inicio con hero section
+✅ Animaciones y efectos
+✅ Responsive design
+✅ Footer con mapa de Google
+
+
+⏳ LO QUE FALTA POR CREAR (OPCIONAL):
+-----------------------------------------------------------------
+Las páginas de los menús desplegables:
+   - Publicar: Normas editoriales, Tipos de contribuciones, etc.
+   - Acerca de: Sobre la revista, Descripción, Convocatorias, etc.
+
+Estas se pueden crear después usando la plantilla base.
+
+
+📖 PLANTILLA PARA PÁGINAS ADICIONALES:
+-----------------------------------------------------------------
+
+Crea archivos en resources/views/publicar/ o resources/views/acerca/
+
+Ejemplo: resources/views/publicar/normas-editoriales.blade.php
+
+@extends('layouts.app')
+@section('title', 'Normas Editoriales - INGÉNESIS')
+@section('content')
+
+<div class="page-header">
+    <div class="container">
+        <h1>Normas Editoriales</h1>
+    </div>
+</div>
+
+<section class="container">
+    <div class="content-section">
+        <h2>Título de la sección</h2>
+        <p>Tu contenido aquí...</p>
+    </div>
+</section>
+
+@endsection
+
+
+🆘 SOLUCIÓN DE PROBLEMAS:
+-----------------------------------------------------------------
+
+❌ Error: "composer no se reconoce"
+   → Instala Composer desde: https://getcomposer.org/
+
+❌ Error: "php no se reconoce"
+   → Instala PHP desde XAMPP o descarga PHP directo
+
+❌ Las imágenes no se ven
+   → Verifica que estén en: public/images/
+
+❌ Error 404 en las rutas
+   → Verifica que routes/web.php esté copiado correctamente
+
+
+📞 PRÓXIMOS PASOS:
+-----------------------------------------------------------------
+
+1. Descarga el ZIP
+2. Ejecuta el script de instalación
+3. Instala Laravel con composer
+4. Levanta el servidor con php artisan serve
+5. Revisa la página en http://localhost:8000
+6. Dime qué te parece y qué más necesitas
+
+
+=================================================================
+
+¿Necesitas ayuda con algún paso? ¡Avísame!
+
+=================================================================
